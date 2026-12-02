@@ -21,7 +21,7 @@
   "accent":           { "light": "{orange.500}", "dark": "{orange.500}", "$description": "the one primary action, the selected item (owner 2026-12-02: brand orange #FF8A00 replaces the Fluent blue; text on it is dark)" },
   "accentHover":      { "light": "{orange.400}", "dark": "{orange.400}" },
   "accentPressed":    { "light": "{orange.600}", "dark": "{orange.600}" },
-  "onAccent":         { "light": "{grey.14}",    "dark": "{grey.14}",  "$description": "text and icons on accent: dark grey, white on #FF8A00 is only 2.2:1" },
+  "onAccent":         { "light": "#6B3A00",    "dark": "#6B3A00",    "$description": "text and icons on accent (owner 2026-12-02): brown #6B3A00, 3.98:1 on #FF8A00, enough for button labels as large text, not for body text" },
   "accentSubtle":     { "light": "{orange.50}",  "dark": "#3A2600",    "$description": "selected row, chip or nav item fill" },
   "onAccentSubtle":   { "light": "{orange.700}", "dark": "{orange.300}" },
   "accentBorder":     { "light": "{orange.200}", "dark": "{orange.700}" },
