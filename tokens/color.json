@@ -1,5 +1,5 @@
 {
-  "$description": "Reference palettes (design v6, owner decision 2026-11-20: Fluent 2). Never used directly by screens: semantic roles in semantic.json point here. Values from @fluentui/tokens: grey (neutrals), brandWeb (the signal blue) and the status colours. Orange is bonbon's own brand colour, kept only for the logo, the mascot and promo labels.",
+  "$description": "Reference palettes (design v6, owner decision 2026-11-20: Fluent 2). Never used directly by screens: semantic roles in semantic.json point here. Values from @fluentui/tokens: grey (neutrals), brandWeb (the signal blue) and the status colours. Orange is bonbon's own brand colour (owner 2026-12-02: #FF8A00 main, #FFB347 light, from the new shiba-bun logo), kept only for the logo, the mascot and promo labels.",
   "grey": {
     "0": "#FFFFFF", "8": "#141414", "12": "#1F1F1F", "14": "#242424", "16": "#292929", "20": "#333333", "26": "#424242",
     "32": "#525252", "38": "#616161", "44": "#707070", "52": "#858585", "62": "#9E9E9E", "74": "#BDBDBD", "82": "#D1D1D1",
@@ -11,8 +11,8 @@
     "150": "#CFE4FA", "160": "#EBF3FC"
   },
   "orange": {
-    "50": "#FFF4ED", "100": "#FFE4D2", "200": "#FFC5A3", "300": "#FF9E6B", "400": "#FF7A3D",
-    "500": "#F45A16", "600": "#CF430D", "700": "#B33A0C", "800": "#8C2F0F", "900": "#5E200B"
+    "50": "#FFF6EA", "100": "#FFE8C7", "200": "#FFD49A", "300": "#FFB347", "400": "#FF9E1F",
+    "500": "#FF8A00", "600": "#E67A00", "700": "#A85400", "800": "#7A3D00", "900": "#4D2600"
   },
   "green": { "10": "#F1FAF1", "60": "#107C10", "70": "#0E700E", "dark": "#54B054", "darkBg": "#052505" },
   "red": { "10": "#FDF3F4", "60": "#C50F1F", "70": "#B10E1C", "dark": "#DC626D", "darkBg": "#3B0509" },
