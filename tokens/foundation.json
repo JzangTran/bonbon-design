@@ -2,6 +2,8 @@
   "$description": "Type, space, shape, elevation, motion, layout (design v6, Fluent 2 values from @fluentui/tokens). One ramp for every platform; sizes in px (web converts to rem).",
   "font": {
     "family": "Be Vietnam Pro",
+    "webFamily": "Inter Variable",
+    "$webNote": "Owner 2026-12-06: the web uses Inter, a tighter, less rounded face with full Vietnamese support; the app keeps Be Vietnam Pro until it is changed there too.",
     "fallback": "'Segoe UI Variable', 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif",
     "mono": "ui-monospace, SFMono-Regular, Consolas, monospace",
     "weights": { "regular": 400, "medium": 500, "semibold": 600, "bold": 600, "extrabold": 600 },
@@ -14,7 +16,7 @@
     "title3":  { "size": 16, "lineHeight": 22, "weight": "semibold", "tracking": 0, "$use": "Fluent Subtitle 2: card title, dialog title, list group" },
     "body":    { "size": 16, "lineHeight": 22, "weight": "regular",  "tracking": 0.01, "$use": "running text on phones, long reading on the web" },
     "bodySm":  { "size": 14, "lineHeight": 20, "weight": "regular",  "tracking": 0.01, "$use": "Fluent Body 1: the default text of web pages, dense lists, tables" },
-    "label":   { "size": 14, "lineHeight": 20, "weight": "semibold", "tracking": 0.01, "$use": "Fluent Body 1 Strong: buttons, tabs, field labels" },
+    "label":   { "size": 14, "lineHeight": 20, "weight": "medium", "tracking": 0.01, "$use": "buttons, tabs, field labels: medium, semibold is for titles only (owner 2026-12-06)" },
     "caption": { "size": 12, "lineHeight": 16, "weight": "regular",  "tracking": 0.01, "$use": "Fluent Caption 1: timestamps, badges, help text" }
   },
   "space": { "0": 0, "1": 4, "2": 8, "3": 12, "4": 16, "5": 20, "6": 24, "8": 32, "10": 40, "12": 48, "16": 64 },

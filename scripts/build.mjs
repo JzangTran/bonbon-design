@@ -23,7 +23,7 @@ css.push(header('/*').replace(/\n$/, ' */\n'))
 css.push(':root {')
 for (const [name, steps] of Object.entries(palette)) for (const [step, hex] of Object.entries(steps)) css.push(`  --bb-${name}-${step}: ${hex};`)
 for (const r of roles) css.push(`  --bb-${kebab(r)}: ${themes.light[r]};${descriptions[r] ? ` /* ${descriptions[r]} */` : ''}`)
-css.push(`  --bb-font-sans: '${font.family}', ${font.fallback};`)
+css.push(`  --bb-font-sans: '${font.webFamily ?? font.family}', ${font.fallback};`)
 css.push(`  --bb-font-mono: ${font.mono};`)
 for (const [k, v] of Object.entries(clean(font.weights))) css.push(`  --bb-weight-${k}: ${v};`)
 for (const [k, t] of Object.entries(clean(type))) {
