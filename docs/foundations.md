@@ -21,7 +21,7 @@ Contrast: text 4.5:1, large text and UI parts 3:1 (WCAG 2.2 1.4.3, 1.4.11). `npm
 
 ## Type
 
-One family on every platform: **Be Vietnam Pro**, drawn for Vietnamese diacritics. Eight named styles; a screen uses three to five of them (Ant Design).
+One family on every platform: **Inter**, tight and even, with full Vietnamese diacritics (the web loads the variable font, the apps the static files). Eight named styles; a screen uses three to five of them (Ant Design).
 
 | Style | Size / line | Weight | Use |
 |---|---|---|---|
