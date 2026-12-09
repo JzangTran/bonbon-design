@@ -1,9 +1,9 @@
 {
   "$description": "Type, space, shape, elevation, motion, layout (design v6, Fluent 2 values from @fluentui/tokens). One ramp for every platform; sizes in px (web converts to rem).",
   "font": {
-    "family": "Be Vietnam Pro",
+    "family": "Inter",
     "webFamily": "Inter Variable",
-    "$webNote": "Owner 2026-12-06: the web uses Inter, a tighter, less rounded face with full Vietnamese support; the app keeps Be Vietnam Pro until it is changed there too.",
+    "$webNote": "Owner 2026-12-06: the web uses Inter, a tighter, less rounded face with full Vietnamese support. Owner 2026-12-09: the app uses Inter too, so the apps and the web read as one product (static files from @expo-google-fonts/inter, the web the variable font).",
     "fallback": "'Segoe UI Variable', 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif",
     "mono": "ui-monospace, SFMono-Regular, Consolas, monospace",
     "weights": { "regular": 400, "medium": 500, "semibold": 600, "bold": 600, "extrabold": 600 },
