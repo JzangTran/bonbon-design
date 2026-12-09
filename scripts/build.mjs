@@ -62,7 +62,7 @@ ts.push(`const light = ${JSON.stringify(themes.light, null, 2)} as const\n`)
 ts.push('export type ColorScheme = { [K in keyof typeof light]: string }\n')
 ts.push(`const dark: ColorScheme = ${JSON.stringify(themes.dark, null, 2)}\n`)
 ts.push('export const colors = { light: light as ColorScheme, dark }\n')
-ts.push(`/** ${font.family}: load these with @expo-google-fonts/be-vietnam-pro; every weight name resolves to at most semibold. */`)
+ts.push(`/** ${font.family}: load these with @expo-google-fonts/${font.family.toLowerCase().replace(/\s+/g, '-')}; every weight name resolves to at most semibold. */`)
 ts.push(`export const fonts = ${JSON.stringify(Object.fromEntries(Object.keys(clean(font.weights)).map((k) => [k, `${familyId}_${fontKey[k]}`])), null, 2)} as const\n`)
 const typeTs = Object.fromEntries(
   Object.entries(clean(type)).map(([k, t]) => [k, { fontSize: t.size, lineHeight: t.lineHeight, fontFamily: `${familyId}_${fontKey[t.weight]}`, letterSpacing: +(t.tracking * t.size).toFixed(2) }]),
